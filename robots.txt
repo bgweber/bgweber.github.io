@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bgweber.github.io/sitemap.xml
+Sitemap: https://bgweber.github.io/GameDataBook/sitemap.xml
+Sitemap: https://bgweber.github.io/AdtechBook/sitemap.xml
